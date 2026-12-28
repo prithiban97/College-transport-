@@ -1,0 +1,47 @@
+[
+  {
+    "id": "BUS-101",
+    "busNumber": "101",
+    "routeName": "Cheyyar - College",
+    "startPoint": "Cheyyar Bus Stand",
+    "destination": "Dhanalakshmi College of Engineering",
+    "pickupPoints": [
+      {"name": "Cheyyar Bus Stand", "time": "07:00 AM"},
+      {"name": "Vandavasi Junction", "time": "07:25 AM"},
+      {"name": "College Main Gate", "time": "08:15 AM"}
+    ],
+    "departureTime": "07:00 AM",
+    "arrivalTime": "08:15 AM",
+    "status": "Active"
+  },
+  {
+    "id": "BUS-102",
+    "busNumber": "102",
+    "routeName": "Kanchipuram - College",
+    "startPoint": "Kanchipuram Bus Stand",
+    "destination": "Dhanalakshmi College of Engineering",
+    "pickupPoints": [
+      {"name": "Kanchipuram Bus Stand", "time": "06:50 AM"},
+      {"name": "Orikkai", "time": "07:15 AM"},
+      {"name": "College Main Gate", "time": "08:20 AM"}
+    ],
+    "departureTime": "06:50 AM",
+    "arrivalTime": "08:20 AM",
+    "status": "Active"
+  },
+  {
+    "id": "BUS-103",
+    "busNumber": "103",
+    "routeName": "Arani - College",
+    "startPoint": "Arani Bus Stand",
+    "destination": "Dhanalakshmi College of Engineering",
+    "pickupPoints": [
+      {"name": "Arani Bus Stand", "time": "06:45 AM"},
+      {"name": "Cheyyar Road Junction", "time": "07:20 AM"},
+      {"name": "College Main Gate", "time": "08:25 AM"}
+    ],
+    "departureTime": "06:45 AM",
+    "arrivalTime": "08:25 AM",
+    "status": "Active"
+  }
+]

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find college bus routes, pickup points and transport timings in one place.">
+  <title>CampusRide | College Transport Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">CR</span><span>Campus<span class="brand-accent">Ride</span><small>TRANSPORT PORTAL</small></span></a>
+    <nav><a href="#routes">Bus routes</a><a href="#admin">Admin</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="live-dot"></span> CAMPUS TRANSPORT, SIMPLIFIED</span>
+        <h1>Your college commute,<br><span>one stop away.</span></h1>
+        <p>Find bus routes, pickup locations and daily timings without searching through notices or messages.</p>
+        <a class="primary-btn" href="#routes">Explore bus routes <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a campus bus">
+        <div class="sun"></div><div class="road"></div>
+        <div class="bus">
+          <div class="bus-sign">CAMPUS EXPRESS</div><div class="bus-window"></div>
+          <div class="bus-front"></div><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div>
+        </div>
+        <div class="route-chip chip-one">● Live route information</div>
+        <div class="route-chip chip-two">08:15 AM · College arrival</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Portal overview">
+      <article><span class="stat-icon">▤</span><div><strong id="route-count">—</strong><small>Available routes</small></div></article>
+      <article><span class="stat-icon">⌖</span><div><strong>Pickup points</strong><small>View stops on each route</small></div></article>
+      <article><span class="stat-icon">◷</span><div><strong>Daily timings</strong><small>Plan your commute</small></div></article>
+    </section>
+
+    <section class="routes-section" id="routes">
+      <div class="section-heading">
+        <div><span class="eyebrow">PLAN YOUR JOURNEY</span><h2>Find your bus route</h2><p>Search by bus number, route name or pickup location.</p></div>
+      </div>
+      <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Try “101”, “Cheyyar” or a pickup point..." aria-label="Search bus routes"><button id="clear-search" type="button">Clear</button></div>
+      <div id="route-list" class="route-grid"><p class="loading">Loading routes...</p></div>
+      <p id="empty-state" class="empty hidden">No routes match your search. Try another bus number or location.</p>
+    </section>
+
+    <section class="admin-section" id="admin">
+      <div class="admin-intro"><span class="eyebrow">PORTAL MANAGEMENT</span><h2>Administrator access</h2><p>Authorized staff can add a new bus route to the portal.</p></div>
+      <form id="admin-form" class="admin-form">
+        <label>Admin key<input id="admin-key" type="password" placeholder="Enter admin key" required></label>
+        <div class="form-grid">
+          <label>Bus number<input id="bus-number" required placeholder="e.g. 104"></label>
+          <label>Route name<input id="route-name" required placeholder="e.g. Town - College"></label>
+          <label>Starting point<input id="start-point" required placeholder="Starting location"></label>
+          <label>Destination<input id="destination" required value="Dhanalakshmi College of Engineering"></label>
+          <label>Departure time<input id="departure" required placeholder="07:00 AM"></label>
+          <label>Arrival time<input id="arrival" required placeholder="08:15 AM"></label>
+        </div>
+        <button class="primary-btn" type="submit">Add route <span>＋</span></button>
+        <p id="admin-message" class="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">CR</span><span>Campus<span class="brand-accent">Ride</span><small>TRANSPORT PORTAL</small></span></a><p>Designed to make campus travel clearer and easier.</p><small>Academic project · Full Stack Web Development</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
